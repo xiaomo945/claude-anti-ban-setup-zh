@@ -73,6 +73,7 @@
 
 平时顺手写的几个无后端零追踪小工具（纯本地浏览器内存跑，不需要登录），如果用得上可以顺便自取：
 
-- **40+ 浏览器本地微工具箱（Prompt 优化 / AI SaaS 毛利 / 拼豆十字绣 / 食谱提纯等）**：<https://useaitools.me/tools/>
+- **41+ 浏览器本地微工具箱（免登录 · Prompt 优化 / 自由职业发票 PDF / 习惯月历等）**：<https://useaitools.me/tools/> · [#41 自由职业发票 PDF 生成器](https://useaitools.me/tools/freelance-invoice-receipt-pdf-maker/)（[Net 7/15/30 账期攻略](https://useaitools.me/guides/freelance-invoice-net-terms-client-billing-guide/)）· [#40 习惯打卡月历 PDF](https://useaitools.me/tools/printable-monthly-habit-calendar-maker/)（[打印技巧](https://useaitools.me/guides/printable-habit-calendar-pdf-workflow-guide/)）
+- **2026 开发者与出海实测指南**：[Cursor vs Windsurf vs Claude Code Token 成本对比](https://useaitools.me/guides/cursor-vs-windsurf-vs-claude-code-token-cost-2026/) · [TikTok/Pinterest ROAS AI 视频广告工具对比](https://useaitools.me/guides/best-ai-video-ad-generators-tiktok-pinterest-roas-2026/) · [`llms.txt` 全站工具目录索引](https://useaitools.me/llms.txt)
 - **Solo Founder Rules Pack（`$9` — 自用 Cursor / Claude / AI Coding 规则集，Gumroad 即买即下）**：<https://9062378722276.gumroad.com/l/solo-founder-rules-pack>
 - **开源 MIT MCP / CLI 仓库**：[kdp-preflight-mcp](https://github.com/xiaomo945/kdp-preflight-mcp) · [kdp-geo-micro-api](https://github.com/xiaomo945/kdp-geo-micro-api) · [useaitools-llms-txt-geo](https://github.com/xiaomo945/useaitools-llms-txt-geo) · [bid-clause-linter-cli](https://github.com/xiaomo945/bid-clause-linter-cli)
