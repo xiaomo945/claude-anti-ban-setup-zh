@@ -55,7 +55,7 @@
 如果你懒得自己摸索 Clash Verge Rev 的 `dialer-proxy` Merge 脚本语法、WebRTC 防漏检查细节、以及 Google Play 免税州完整付款流程，林默把这套自用 400 元实测打磨出来的笔记重新排版精修后，整理成了**一份纯自助数字交付包**：
 
 - **完整试读与指南入口**：**<https://useaitools.me/guides/claude-zh-stable-ip-setup-guide/>**
-- **自助获取店面（`$6.99` 美元，仅为原 400 元方案零头）**：**<https://9062378722276.gumroad.com/>**
+- **自助获取直链（`$6.99` 美元，仅为原 400 元方案零头）**：**<https://9062378722276.gumroad.com/l/claude-zh-stable-setup-guide>**（[店面全部套件](https://9062378722276.gumroad.com/)）
 
 **完整交付包里面有什么**：
 1. 完整图文实操手册（Word `.docx` 精修版 + 浏览器本地可另存 PDF 的 `.html` 版）
